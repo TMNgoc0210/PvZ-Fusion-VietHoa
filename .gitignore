@@ -1,0 +1,26 @@
+# Game data: never commit (the release contains only deltas)
+VietnameseGame/
+release/
+work/
+*.unity3d
+*.resource
+*.resS
+*.dat
+*.dll
+*.exe
+*.ttf
+*.vhd
+
+# Third-party binaries and caches
+tools/deps/
+__pycache__/
+*.pyc
+
+# Local only (AI notes, test helpers, docs for the unpublished full-game build)
+CLAUDE.md
+AGENTS.md
+.claude/
+tools/run_codex.ps1
+tools/game_test.ps1
+tools/tests/
+docs/DOC_TRUOC_KHI_CHOI.txt

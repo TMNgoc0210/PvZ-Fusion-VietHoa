@@ -1,0 +1,53 @@
+VIỆT HÓA PLANTS VS. ZOMBIES FUSION 4.2 — PHIÊN BẢN 1.0.0
+=========================================================
+
+Bản Việt hóa dựa trên bản dịch tiếng Anh Hotfix 4 của Tproplay. Đã dịch: menu, cài đặt, phím tắt,
+hướng dẫn, gợi ý trong màn, thông báo và phần mô tả trong Niên giám (Almanac). Tên cây, zombie và
+tên riêng các chế độ chơi được giữ nguyên tiếng Anh. Font chữ của game được bổ sung đầy đủ dấu tiếng Việt.
+
+Bộ cài KHÔNG chứa game. Nó chỉ chứa phần thay đổi và áp lên game bạn đang có.
+
+YÊU CẦU
+- PvZ Fusion 4.2 bản PC, một trong hai bản:
+    + bản tiếng Trung gốc 4.2, hoặc
+    + bản đã cài tiếng Anh Hotfix 4 (Tproplay).
+  Bản khác (4.1, 4.3, đã cài mod khác) sẽ bị từ chối, game không bị sửa.
+- Windows 10/11 64-bit (đã có sẵn .NET Framework 4). Không cần mạng, không cần quyền Administrator
+  (trừ khi game nằm trong C:\Program Files).
+- Ổ chứa game còn trống ít nhất 1,2 GB.
+
+CÀI ĐẶT
+1. Đóng game.
+2. Chạy PvZ_Fusion_4.2_VietHoa_v1.0.0_Setup.exe.
+   - Bộ cài tự tìm thư mục game (thư mục có PlantsVsZombiesRH.exe). Mẹo: chép file EXE vào ngay
+     thư mục game thì bộ cài nhận ra ngay.
+   - Nếu tìm thấy nhiều thư mục game, gõ số thứ tự để chọn.
+   - Nếu không tìm thấy, một cửa sổ chọn thư mục sẽ mở ra: chọn thư mục game rồi bấm OK.
+3. Chọn 1 (Cài tiếng Việt). Quá trình mất khoảng 1–3 phút.
+4. Khi thấy "ĐÃ CÀI XONG", mở PlantsVsZombiesRH.exe để chơi.
+
+Trình cài kiểm tra SHA-256 của game trước khi cài, sao lưu 2 tệp gốc vào thư mục "VietHoa_SaoLuu"
+trong thư mục game, và kiểm tra lại toàn bộ nội dung sau khi cài. Save game không bị thay đổi.
+
+GỠ CÀI ĐẶT
+Chạy lại bộ cài, chọn 2. Game trở về đúng bản trước khi cài (tiếng Trung hoặc tiếng Anh).
+Đừng xóa thư mục "VietHoa_SaoLuu" nếu còn muốn gỡ.
+
+KIỂM TRA TRẠNG THÁI
+Chạy lại bộ cài, chọn 3: cho biết game đang là bản tiếng Trung, tiếng Anh hay đã Việt hóa.
+
+DÒNG LỆNH (tùy chọn)
+PvZ_Fusion_4.2_VietHoa_v1.0.0_Setup.exe --install   --game "D:\Games\PvZ Fusion" --yes
+PvZ_Fusion_4.2_VietHoa_v1.0.0_Setup.exe --uninstall --game "D:\Games\PvZ Fusion" --yes
+PvZ_Fusion_4.2_VietHoa_v1.0.0_Setup.exe --check     --game "D:\Games\PvZ Fusion" --yes
+
+LỖI THƯỜNG GẶP
+- "Game đang chạy": đóng game (xem Task Manager) rồi chạy lại.
+- "không khớp bản 4.2 ...": game không phải bản 4.2 tiếng Trung gốc / tiếng Anh Hotfix 4, hoặc đã cài
+  mod khác. Cài lại game gốc rồi thử lại.
+- Phần mềm diệt virus / SmartScreen cảnh báo: bộ cài không có chữ ký số. Kiểm tra SHA-256 của file
+  EXE với file .sha256 trên trang phát hành trước khi chạy.
+
+LƯU Ý
+- Màn chơi tùy chỉnh (Level Editor) giữ nguyên tên cổng/nút tiếng Anh để tương thích với màn của cộng đồng.
+- Bảng điều khiển gỡ lỗi (F8) giữ tiếng Anh.
